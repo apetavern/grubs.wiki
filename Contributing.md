@@ -1,1 +1,1 @@
-# Contributing
+### This section is dedicated to helping you contribute to this project.
